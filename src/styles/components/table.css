@@ -98,6 +98,14 @@
   white-space: nowrap;
 }
 
+.data-table .table th:has(.ui-check),
+.data-table .table td:has(.ui-check),
+.data-table .table th:has(input[type='checkbox']),
+.data-table .table td:has(input[type='checkbox']) {
+  overflow: visible;
+  text-overflow: clip;
+}
+
 .data-table .table td:has(.actions),
 .table th.is-pinned-auto,
 .table td.is-pinned-auto {
@@ -207,6 +215,8 @@
   box-sizing: border-box;
   padding-left: 12px;
   padding-right: 12px;
+  overflow: visible;
+  text-overflow: clip;
 }
 
 .table th.is-resizable {
