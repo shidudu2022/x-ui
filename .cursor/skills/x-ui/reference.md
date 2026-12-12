@@ -62,7 +62,7 @@ AppShell, Brand, Breadcrumbs, NavIcon, Sidebar, ThemeDrawer, Topbar, UserMenu
 
 ## `@/components/charts`
 
-AreaChart, BarChart (`layout?: 'vertical'|'horizontal'`), ChartContainer, ChartLegendContent, ChartTooltipContent, LineChart, PieChart, RadialProgress, CHART_COLORS, CHART_STATUS, chartAxisProps, chartGridProps
+AreaChart, BarChart (`layout?: 'vertical'|'horizontal'`), ChartContainer, ChartLegendContent, ChartTooltipContent, LineChart, PieChart (`donut?`, `showLegend?`, `animate?: boolean` 默认 false，不播 recharts 入场动画), RadialProgress, CHART_COLORS, CHART_STATUS, chartAxisProps, chartGridProps
 
 ```ts
 CHART_STATUS = { success, warn, danger, info, neutral, primary }

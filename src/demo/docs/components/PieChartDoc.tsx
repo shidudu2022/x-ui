@@ -5,7 +5,11 @@ import { ComponentDocLayout } from '../ComponentDocLayout'
 import { docMeta, type PropDef } from '../docMeta'
 
 const meta = docMeta('pie-chart')
-const props: PropDef[] = [{ name: 'donut', type: 'boolean', desc: { en: "Radial", zh: "环形" } }]
+const props: PropDef[] = [
+  { name: 'donut', type: 'boolean', desc: { en: "Radial", zh: "环形" } },
+  { name: 'showLegend', type: 'boolean', desc: { en: "Show legend (default true)", zh: "显示图例（默认 true）" } },
+  { name: 'animate', type: 'boolean', desc: { en: "Play enter / data-change animation (default false; janks when many charts mount at once)", zh: "播放入场 / 数据变化动画（默认 false；多图同时挂载时易卡顿）" } },
+]
 
 export function PieChartDoc() {
   const d = useDemoT()

@@ -13,10 +13,17 @@ export function PieChart({
   data,
   donut = false,
   showLegend = true,
+  animate = false,
 }: {
   data: PieDatum[]
   donut?: boolean
   showLegend?: boolean
+  /**
+   * Play the recharts sector enter / data-change animation (~1.5s). Off by default:
+   * it janks when several charts mount at once (tabs, dashboards) and replays on every
+   * data refresh.
+   */
+  animate?: boolean
 }) {
   return (
     <ResponsiveContainer width="100%" height="100%">
@@ -32,6 +39,7 @@ export function PieChart({
           paddingAngle={3}
           stroke="var(--surface)"
           strokeWidth={2}
+          isAnimationActive={animate}
         >
           {data.map((entry, i) => (
             <Cell key={entry.name} fill={entry.color ?? CHART_COLORS[i % CHART_COLORS.length]} />

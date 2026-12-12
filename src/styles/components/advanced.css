@@ -733,6 +733,8 @@
   font-family: var(--mono);
   font-size: 12px;
   line-height: 1.55;
+  /* Height follows content; maxHeight is set via CodeBlock prop / inline style */
+  height: auto;
 }
 
 .code-block.is-compact .code-block-bar {
@@ -741,7 +743,6 @@
 
 .code-block.is-compact .code-block-pre {
   padding: 8px 10px;
-  max-height: 4.8em;
   overflow: auto;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
